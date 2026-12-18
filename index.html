@@ -9,10 +9,13 @@
     <meta property="og:description" content="The race for 2028 is on! Explore the new election scenario, challenge a friend online, and campaign your way to the White House.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://electionrunforpresident.com/">
-    <meta property="og:image" content="https://electionrunforpresident.com/images/feature-graphic.png">
-    <link rel="icon" href="images/favicon.ico" sizes="any">
-    <link rel="icon" type="image/png" href="images/favicon-16x16.png" sizes="16x16">
-    <link rel="icon" type="image/png" href="images/favicon-32x32.png" sizes="32x32">
+    <meta property="og:image" content="https://electionrunforpresident.com/images/feature-graphic.png?v=20261219">
+    <link rel="icon" href="images/favicon.ico?v=20261219" sizes="any">
+    <link rel="icon" type="image/png" href="images/favicon-16x16.png?v=20261219" sizes="16x16">
+    <link rel="icon" type="image/png" href="images/favicon-32x32.png?v=20261219" sizes="32x32">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png?v=20261219">
+    <link rel="manifest" href="site.webmanifest">
+    <meta property="og:image:alt" content="Election: Run For President — official game artwork">
     <style>
         * {
             margin: 0;
@@ -267,6 +270,9 @@
 
         .store-badge {
             display: inline-block;
+            width: 180px;
+            max-width: 100%;
+            flex: 0 0 auto;
             line-height: 0;
             transition: transform 0.2s, opacity 0.2s;
         }
@@ -277,8 +283,9 @@
         }
 
         .store-badge img {
-            width: 180px;
+            width: 100%;
             height: auto;
+            aspect-ratio: 135 / 40;
             display: block;
         }
 
@@ -373,10 +380,6 @@
                 align-items: center;
             }
 
-            .store-badge img {
-                width: 100%;
-                max-width: 180px;
-            }
         }
     </style>
 </head>
