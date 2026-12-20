@@ -165,11 +165,12 @@
         </header>
 
         <main>
-            <p class="last-updated"><strong>Last Updated:</strong> October 23, 2026</p>
+            <p class="last-updated"><strong>Last Updated:</strong> December 20, 2026</p>
 
             <h2>Summary</h2>
+            <p><a href="#delete-data">Request deletion of your data</a></p>
             <p>
-                Election: Run For President requires no accounts, usernames, or sign-ups, and has no advertising or analytics. Online Multiplayer sends game data and optional text chat messages between the two players. Chat messages are visible to your opponent, so do not include personal information. See below for how multiplayer and chat work.
+                Election: Run For President requires no separate game account, username, or sign-up, and has no advertising or analytics. Online Multiplayer sends game data and optional text chat messages between the two players. Chat messages are visible to your opponent, so do not include personal information. On Android, optional ownership tools use Google Play. Saving or restoring access sends signed license information to our recovery service.
             </p>
 
             <h2>Introduction</h2>
@@ -178,16 +179,15 @@
             </p>
 
             <h2>What We Do NOT Collect</h2>
-            <p>We do not ask you to provide personal information to play. Apart from information you choose to include in multiplayer chat, we do NOT collect or share:</p>
+            <p>We do not ask you to provide personal information to play. Apart from information you choose to include in chat or support requests and the ownership information described below, the game does not collect the following:</p>
             <ul>
                 <li>Personal identification information, such as your name, email address, or phone number</li>
-                <li>Accounts, usernames, passwords, or player profiles</li>
+                <li>Game account passwords, usernames or player profiles</li>
                 <li>Location data</li>
                 <li>Usage analytics, telemetry, or gameplay statistics</li>
                 <li>Device information or device identifiers</li>
                 <li>Advertising identifiers</li>
-                <li>Contacts, photos, microphone or camera data, or any other data from your device</li>
-                <li>Any other personal or identifying information</li>
+                <li>Contacts, photos, microphone or camera data</li>
             </ul>
 
             <h2>Single-Player and Local Play</h2>
@@ -195,11 +195,16 @@
                 Single-player games, games against the computer, and local pass-and-play games on one device never send any information over the internet. Everything about these games stays on your device.
             </p>
 
-            <h2>Online Multiplayer: A Limited Exception</h2>
-            <p>
-                Online Multiplayer is the only part of the game that communicates over the internet. It is an exception to the "no data leaves your device" statement above, so we want to be completely clear about how it works.
-            </p>
+            <h2>Optional Android ownership checks</h2>
+            <p>In the Google Play closed test, you can play all included scenarios without using these tools. They help us test whether existing owners can keep the original 13 scenarios when they change devices. Test records are separate from production.</p>
+            <h3>Check Google Play Ownership</h3>
+            <p>The game asks Google Play to confirm your license. It checks the signed response on your device. Check alone does not send that response to our recovery server. The response confirms license status at the time of the check. It does not tell us the original purchase date.</p>
+            <h3>Save original 13 and Restore access</h3>
+            <p>When you select either option, the game sends the signed Google Play response to our recovery service over HTTPS. Supabase hosts this service for Digomind Productions. The response includes an identifier specific to your Google Play account and this game, license status, app package and version, check time, a random request number, signature and any additional licensing fields supplied by Google Play. We use these details to match your account, save or restore access and prevent reuse of a response. We do not receive your Google password or payment card details.</p>
+            <p>The database stores a keyed hash of the identifier so we can recognize the same account. We keep the access record for as long as needed to restore your scenarios. We do not save the raw license response in the recovery database. A separate hash used to detect repeated requests expires after five minutes. If we cannot find active access, a support reference expires 14 days after the last unsuccessful lookup. The service removes expired entries on the next check. A local record lets the game recognize saved access offline.</p>
+            <p>If you contact support about a missing purchase, we may use your email, support reference and Google Play order information to verify the purchase and your claim. We may keep a hash of a verified order number with the access record to prevent duplicate claims. Never send your password or payment details. We do not sell ownership data or use it for advertising or profiling.</p>
 
+            <h2>Online Multiplayer</h2>
             <h3>How a multiplayer match works</h3>
             <ul>
                 <li>One player creates a match and the game shows a short room code.</li>
@@ -245,7 +250,7 @@
 
             <h3>Internet infrastructure</h3>
             <p>
-                Like any internet connection, the network services that carry multiplayer traffic must momentarily handle technical connection details, such as an IP address, in order to deliver data between the two players. We do not use this information for advertising or profiling. Infrastructure providers may process technical logs to operate and secure their services; these are subject to the providers’ retention practices.
+                Like any internet connection, the network services that carry multiplayer or ownership traffic must momentarily handle technical connection details, such as an IP address, in order to deliver data between the two players. We do not use this information for advertising or profiling. Infrastructure providers may process technical logs to operate and secure their services; these are subject to the providers’ retention practices.
             </p>
 
             <h2>Game Data Storage</h2>
@@ -268,9 +273,9 @@
                 Local game data remains on your device. Multiplayer game data and chat messages travel through the connection service to the other player. Avoid including personal information in chat, since your opponent can read the messages you send.
             </p>
 
-            <h2>Your Rights</h2>
+            <h2 id="delete-data">How to request deletion of your data</h2>
             <p>
-                There is no player account or saved chat history to access, correct, or delete from within the game. You can delete the game from your device at any time, which removes all locally stored game data. This does not remove messages your opponent has already seen or copied.
+                Uninstalling the game removes local game data. It does not delete server records or messages another player copied. To request access, correction or deletion of your Android ownership or support records, email <a href="mailto:celery-70-diodes@icloud.com">celery-70-diodes@icloud.com</a>. Use the subject “Election: Run for President data request”. Tell us which records you want deleted and include your support reference if available. We may need to verify your request. After verification, we delete the requested ownership record, related order hash and support reference from the recovery database. We do not require an additional retention period for those records. Deletion may prevent automatic restoration on another device. This does not delete your Google Play order history. Temporary multiplayer and replay records expire as described above.
             </p>
 
             <h2>Changes to This Privacy Policy</h2>
@@ -288,7 +293,7 @@
 
             <h2>Consent</h2>
             <p>
-                By using Election: Run For President, you consent to this Privacy Policy.
+                You can skip online multiplayer and Android ownership tools and still play locally.
             </p>
         </main>
 
